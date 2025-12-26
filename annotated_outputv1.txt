@@ -1,0 +1,46 @@
+Next up
+
+Clear
+[element=button class="queue__clear sc-button sc-button-medium sc-text-h4 sc-px-1.5x sc-py-0.75x sc-mr-1x" type="button"]
+
+Skip to previous
+[element=button class="skipControl sc-ir playControls__control playControls__prev sc-button sc-button-secondary sc-button-large sc-button-icon sc-mr-2x skipControl__previous"]
+
+Pause current
+[element=button class="playControl sc-ir playControls__control playControls__play sc-button-play sc-button-large sc-mr-2x playing" type="button" label="Pause current"]
+
+Skip to next
+[element=button class="skipControl sc-ir playControls__control playControls__next sc-button sc-button-secondary sc-button-large sc-button-icon sc-mr-3x skipControl__next"]
+
+Shuffle
+[element=button class="shuffleControl sc-ir sc-button sc-button-secondary sc-button-small sc-button-icon sc-mr-1x" label="Shuffle"]
+
+Repeat track
+[element=button class="repeatControl sc-ir sc-button sc-button-secondary sc-button-small sc-button-icon" label="Repeat"]
+
+Current time: 2 seconds
+
+0:02
+
+Duration: 3 minutes 10 seconds
+
+3:10
+
+Volume
+
+Use shift and the arrow up and down keys to change the volume.
+
+A77A 61RL
+[element=a class="playbackSoundBadge__lightLink sc-link-light sc-link-secondary sc-truncate sc-text-h5" href="/emily0605owen" title="A77A 61RL"]
+
+Current track: HUNTRIX - golden (kpop demon hunters OST)
+[element=a class="playbackSoundBadge__titleLink sc-truncate sc-text-h5 sc-link-primary" href="/emily0605owen/huntrx-golden-kpop-demon-hunters-ost" title="HUNTRIX - golden (kpop demon hunters OST)"]
+
+HUNTRIX - golden (kpop demon hunters OST)
+[element=a class="playbackSoundBadge__titleLink sc-truncate sc-text-h5 sc-link-primary" href="/emily0605owen/huntrx-golden-kpop-demon-hunters-ost" title="HUNTRIX - golden (kpop demon hunters OST)"]
+
+Liked
+[element=button class="sc-button-like playbackSoundBadge__like sc-button-secondary sc-mr-1x sc-button sc-button-small sc-button-icon sc-button-responsive sc-button-selected" type="button" label="Unlike"]
+
+Follow
+[element=button class="sc-button-follow playbackSoundBadge__follow sc-mr-1x sc-button sc-button-small sc-button-icon sc-button-responsive sc-button-secondary m-boldIcon" type="button" label="Follow"]
